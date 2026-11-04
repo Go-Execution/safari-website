@@ -7,7 +7,6 @@ export default function Header() {
   const [scrolled, setScrolled] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
   const location = useLocation();
-  const isHome = location.pathname === '/';
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 40);
@@ -24,13 +23,12 @@ export default function Header() {
     return () => { document.body.style.overflow = ''; };
   }, [menuOpen]);
 
-  const isTransparent = isHome && !scrolled;
   const handleNavClick = useCallback(() => setMenuOpen(false), []);
 
   return (
     <>
       {/* Utility bar */}
-      <div className={`hidden lg:block bg-espresso-dark text-sand/70 text-xs transition-all duration-300 ${scrolled && !isHome ? 'max-h-0 overflow-hidden opacity-0' : 'max-h-10 opacity-100'}`}>
+      <div className={`hidden lg:block bg-espresso-dark text-sand/70 text-xs transition-all duration-300 ${scrolled ? 'max-h-0 overflow-hidden opacity-0' : 'max-h-10 opacity-100'}`}>
         <div className="mx-auto max-w-content px-6 lg:px-12 flex items-center justify-between py-2">
           <div className="flex items-center gap-6">
             <a href={`tel:${SITE.phoneHref}`} className="flex items-center gap-2 hover:text-terracotta transition-colors">
@@ -51,7 +49,7 @@ export default function Header() {
       </div>
 
       {/* Main header */}
-      <header className={`sticky top-0 z-40 transition-all duration-500 ${isTransparent ? 'bg-transparent' : 'bg-espresso/95 backdrop-blur-md border-b border-espresso-light/20'}`}>
+      <header className={`sticky top-0 z-40 bg-espresso/95 backdrop-blur-md border-b border-espresso-light/20 transition-all duration-300 ${scrolled ? 'shadow-md' : ''}`}>
         <div className="mx-auto max-w-content px-5 lg:px-12">
           <div className="flex items-center justify-between h-16 lg:h-20">
             {/* Logo */}
