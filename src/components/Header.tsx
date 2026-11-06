@@ -66,9 +66,7 @@ export default function Header() {
                 <Link
                   key={link.path}
                   to={link.path}
-                  className={`text-sm font-medium tracking-wide transition-colors relative group py-2 ${
-                    isTransparent ? 'text-cream/85 hover:text-cream' : 'text-cream/85 hover:text-cream'
-                  } ${location.pathname === link.path ? 'text-amber' : ''}`}
+                  className={`text-sm font-medium tracking-wide transition-colors relative group py-2 text-cream/85 hover:text-cream ${location.pathname === link.path ? 'text-amber' : ''}`}
                 >
                   {link.label}
                   <span className={`absolute -bottom-0.5 left-0 h-0.5 bg-amber origin-left transition-transform duration-400 ${location.pathname === link.path ? 'scale-x-100' : 'scale-x-0 group-hover:scale-x-100'}`} />
