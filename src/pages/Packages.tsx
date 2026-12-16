@@ -18,7 +18,8 @@ export default function Packages() {
           <div className="mx-auto max-w-content px-5 lg:px-12 w-full">
             <p className="eyebrow text-amber mb-4 animate-fade-up">Safari packages</p>
             <h1 className="font-display text-4xl lg:text-h1 font-light text-cream animate-fade-up">Our Packages</h1>
-            <p className="text-cream/65 text-lg mt-4 max-w-xl">Four signature journeys through Botswana's wildest places — each fully customisable to your pace and interests.</p>
+            <p className="text-cream/65 text-lg mt-4 max-w-xl">Nine signature journeys through Botswana's wildest places — each fully customisable to your pace and interests.</p>
+            <p className="text-amber/90 text-xs font-semibold uppercase tracking-widest mt-3">* All package prices depend on season</p>
           </div>
         </div>
       </section>
@@ -26,7 +27,7 @@ export default function Packages() {
       {/* Packages grid */}
       <section className="py-20 lg:py-32 bg-sand">
         <div className="mx-auto max-w-content px-5 lg:px-12">
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
             {packages.map((pkg) => (
               <PackageCard key={pkg.slug} pkg={pkg} />
             ))}

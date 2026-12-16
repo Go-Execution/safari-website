@@ -255,6 +255,320 @@ export const packages: Package[] = [
       },
     ],
   },
+  {
+    slug: '8-day-botswana-romantic-safari',
+    name: '8 Day Okavango, Moremi & Chobe Romantic Safari',
+    shortName: '8 Day Romantic Safari',
+    category: 'Couples Fly-In Safari',
+    duration: '8 Days / 7 Nights',
+    price: 'From $9,102',
+    priceNote: 'For 2 adults. All package prices depend on season.',
+    heroImage: 'https://images.pexels.com/photos/35722304/pexels-photo-35722304.jpeg?auto=compress&cs=tinysrgb&h=1000&w=1800',
+    gallery: [
+      'https://images.pexels.com/photos/35722304/pexels-photo-35722304.jpeg?auto=compress&cs=tinysrgb&h=1000&w=1800',
+      '/assets/images/packages/delta-chalet.jpg',
+      '/assets/images/packages/luxury-bush-plane-flight.jpg',
+      '/assets/images/big5/elephant.jpg',
+    ],
+    accommodation: 'Luxury Delta camps & Savute Elephant Lodge (2 adults)',
+    meals: 'Daily breakfast, lunches, romantic dinners & sundowners as per lodge itinerary.',
+    highlights: [
+      'Scenic light aircraft flight into the Okavango Delta',
+      'Traditional mokoro excursion through the Delta channels',
+      'Full-day guided game drives in Moremi Game Reserve',
+      'Chobe River afternoon wildlife boat cruise',
+      'Private sundowners and special romantic dinner for two',
+    ],
+    note: 'Designed for 2 adults. Suggested route: Maun → Okavango Delta → Moremi Game Reserve → Chobe National Park → Kasane.',
+    overview:
+      'An eight-day luxury romantic safari for two adults from Maun through the Okavango Delta, Moremi Game Reserve, and Chobe National Park to Kasane — pairing scenic bush flights and mokoro trails with private sundowners and intimate wildlife encounters.',
+    itinerary: [
+      {
+        day: 'Day 1',
+        title: 'Arrival in Maun & transfer to the Okavango Delta',
+        text: "• Arrive at Maun International Airport.\n• Meet and greet by your Safari Knight Tours representative.\n• Board a scenic light aircraft flight into the Okavango Delta.\n• Transfer to your Savute Elephant Lodge.\n• Enjoy lunch and time to relax.\n• Afternoon sunset experience overlooking the Delta.\n• Romantic dinner at the lodge.",
+      },
+      {
+        day: 'Day 2',
+        title: 'Discover the Okavango Delta',
+        text: "• Early morning breakfast.\n• Traditional mokoro excursion through the Delta channels, subject to water conditions.\n• Discover the beautiful waterways and birdlife.\n• Return to camp for lunch and relaxation.\n• Afternoon wildlife experience by boat or safari vehicle, depending on the camp.\n• Enjoy a private sundowner and romantic dinner.",
+      },
+      {
+        day: 'Day 3',
+        title: 'Okavango Delta → Moremi Game Reserve',
+        text: "• Breakfast at the lodge.\n• Scenic flight or arranged transfer to the Moremi region.\n• Check in and enjoy lunch.\n• Afternoon guided game drive.\n• Look out for elephants, giraffes, zebras, lions and other wildlife.\n• Return to camp for dinner under the African sky.",
+      },
+      {
+        day: 'Day 4',
+        title: 'Full-day safari in Moremi',
+        text: "• Early morning tea or coffee.\n• Morning game drive with an experienced safari guide.\n• Explore the lagoons, floodplains and woodland habitats.\n• Return for brunch and relaxation.\n• Afternoon game drive.\n• Enjoy a sundowner in the African wilderness.\n• Dinner and overnight at the lodge.",
+      },
+      {
+        day: 'Day 5',
+        title: 'Moremi → Chobe National Park',
+        text: "• Breakfast at the lodge.\n• Transfer towards the Chobe region, with connections arranged according to the selected camps.\n• Arrive at your accommodation and enjoy lunch.\n• Afternoon at leisure.\n• Optional wildlife viewing or a relaxing lodge experience.\n• Dinner and overnight.",
+      },
+      {
+        day: 'Day 6',
+        title: 'Explore Chobe National Park',
+        text: "• Early morning game drive in Chobe National Park.\n• Search for elephants, buffalo, giraffes, antelope and predators.\n• Return to the lodge for breakfast.\n• Leisure time and lunch.\n• Afternoon boat cruise along the Chobe River.\n• Enjoy spectacular views of elephants and other wildlife gathering along the riverbanks.\n• Sunset drinks followed by dinner.",
+      },
+      {
+        day: 'Day 7',
+        title: 'Chobe relaxation & romantic experience',
+        text: "• Leisurely breakfast overlooking the African wilderness.\n• Optional morning game drive.\n• Enjoy a relaxed afternoon at the lodge.\n• Optional spa treatment or private wildlife excursion.\n• Special romantic dinner arranged for two.\n• Celebrate the final evening of your Botswana safari.",
+      },
+      {
+        day: 'Day 8',
+        title: 'Departure from Botswana',
+        text: "• Breakfast at the lodge.\n• Check out and transfer to Kasane International Airport.\n• Assistance with departure arrangements. End of your unforgettable Botswana safari.",
+      },
+    ],
+  },
+  {
+    slug: '5-day-moremi-khwai-private-safari',
+    name: '5 Day Moremi & Khwai Private 4x4 Safari',
+    shortName: '5 Day Moremi & Khwai',
+    category: 'Private 4x4 Lodge Safari',
+    duration: '5 Days / 4 Nights',
+    price: 'From $5,800',
+    priceNote: 'For 4 adults. All package prices depend on season.',
+    heroImage: '/assets/images/safari-camp-history.jpg',
+    gallery: [
+      '/assets/images/safari-camp-history.jpg',
+      '/assets/images/big5/lion.jpg',
+      '/assets/images/plan-your-trip.jpg',
+      'https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?auto=format&fit=crop&w=1200&q=80',
+    ],
+    accommodation: 'Moremi Game Reserve lodge/tented camp (2 nights) & Khwai lodge (2 nights)',
+    meals: 'All breakfasts, lunches, sundowners & dinners at camp/lodge as outlined.',
+    highlights: [
+      'Private 4x4 safari vehicle transfers from Maun',
+      'Two full nights in Moremi Game Reserve with guided game drives',
+      'Two nights in the wildlife-rich Khwai Community Concession',
+      'Traditional mokoro excursion and sunset sundowner',
+      'Optional night game drive where permitted by the concession',
+    ],
+    note: 'Designed for 4 adults starting and ending in Maun (Destination: Maun, Moremi Game Reserve and Khwai).',
+    overview:
+      'A five-day private 4x4 safari for four adults exploring Maun, Moremi Game Reserve, and the Khwai Community Concession — combining Big Five game drives, mokoro excursions, Khwai River tracking, and optional night drives.',
+    itinerary: [
+      {
+        day: 'Day 1',
+        title: 'Arrival in Maun & transfer to Moremi',
+        text: "• Meet and greet at Maun International Airport.\n• Depart for Moremi Game Reserve in a private 4x4 safari vehicle.\n• Enjoy a scenic journey with wildlife viewing along the way.\n• Arrive at the lodge or tented camp.\n• Lunch and check-in.\n• Afternoon guided game drive.\n• Dinner under the African sky.\n• Overnight: Moremi Game Reserve.",
+      },
+      {
+        day: 'Day 2',
+        title: 'Full-day Moremi safari',
+        text: "• Early morning tea or coffee.\n• Morning game drive to explore Moremi's wildlife.\n• Search for elephants, lions, leopards, buffalo and giraffes.\n• Return to camp for breakfast or brunch.\n• Afternoon leisure time.\n• Afternoon game drive.\n• Dinner and overnight at the lodge.\n• Overnight: Moremi Game Reserve – Night 2.",
+      },
+      {
+        day: 'Day 3',
+        title: 'Moremi → Khwai Community Concession',
+        text: "• Breakfast at the camp.\n• Check out and transfer towards Khwai.\n• Wildlife viewing along the way.\n• Arrive at the selected lodge.\n• Lunch and relaxation.\n• Afternoon mokoro excursion, subject to water levels.\n• Enjoy a traditional sundowner experience.\n• Dinner at the lodge.\n• Overnight: Khwai.",
+      },
+      {
+        day: 'Day 4',
+        title: 'Khwai wilderness experience',
+        text: "• Early morning guided game drive.\n• Explore the Khwai River area.\n• Return for breakfast.\n• Relax at the lodge or enjoy optional activities.\n• Afternoon game drive.\n• Optional night drive where permitted by the concession.\n• Dinner and overnight.\n• Overnight: Khwai – Night 2.",
+      },
+      {
+        day: 'Day 5',
+        title: 'Khwai → Maun & departure',
+        text: "• Early morning breakfast.\n• Optional short morning game drive, depending on departure schedule.\n• Check out and transfer to Maun.\n• Arrive at Maun International Airport for onward departure. End of safari.",
+      },
+    ],
+  },
+  {
+    slug: '10-day-botswana-4x4-self-drive',
+    name: '10 Day Botswana 4x4 Self-Drive Adventure',
+    shortName: '10 Day 4x4 Self-Drive',
+    category: '4x4 Self-Drive Safari',
+    duration: '10 Days / 9 Nights',
+    price: 'From $11,050',
+    priceNote: 'Suggested group of 2–4 travellers. All package prices depend on season.',
+    heroImage: '/assets/images/plan-your-trip.jpg',
+    gallery: [
+      '/assets/images/plan-your-trip.jpg',
+      '/assets/images/big5/buffalo.jpg',
+      'https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=1200&q=80',
+      '/assets/images/packages/mobile-camping-safari.jpg',
+    ],
+    accommodation: 'Pre-booked wilderness campsites and lodges across Maun, Moremi, Khwai, Savuti, Chobe & Kasane',
+    meals: 'Self-catering provisions plus camp and lodge dining along the route.',
+    highlights: [
+      'Fully equipped 4x4 safari vehicle with thorough Maun handover briefing',
+      'Pre-booked campsites and lodges across Moremi, Khwai, Savuti & Chobe',
+      'Navigate iconic 4x4 tracks through Savuti Marsh & Chobe Riverfront',
+      'Optional mokoro excursion in Khwai & Chobe River boat cruise in Kasane',
+    ],
+    note: 'Suggested group: 2–4 travellers. Route: Maun → Makgadikgadi Pans → Moremi Game Reserve → Khwai → Savuti → Chobe Riverfront → Kasane.',
+    overview:
+      'A ten-day self-drive adventure in a fully equipped 4x4 safari vehicle from Maun to Kasane — offering wildlife viewing, cultural experiences, scenic landscapes, and authentic African wilderness across Moremi, Khwai, Savuti, and Chobe.',
+    itinerary: [
+      {
+        day: 'Day 1',
+        title: 'Arrival in Maun',
+        text: "• Arrive at Maun International Airport.\n• Collect your pre-booked, fully equipped 4x4 vehicle.\n• Meet your rental representative for a vehicle briefing.\n• Purchase groceries, drinking water, fuel and safari supplies.\n• Visit local shops for any last-minute requirements.\n• Relax at your lodge or campsite.\n• Overnight: Maun.",
+      },
+      {
+        day: 'Day 2',
+        title: 'Maun → Moremi Game Reserve',
+        text: "• Early breakfast and departure.\n• Drive towards Moremi South Gate.\n• Complete park entry formalities.\n• Enjoy wildlife viewing along the way.\n• Look out for elephants, giraffes, zebras and antelope.\n• Arrive at your pre-booked campsite.\n• Set up camp and enjoy dinner around the fire.\n• Overnight: Moremi Game Reserve.",
+      },
+      {
+        day: 'Day 3',
+        title: 'Explore Moremi Game Reserve',
+        text: "• Early morning self-drive game viewing.\n• Explore the reserve's woodland, floodplains and lagoons.\n• Return to camp for breakfast.\n• Relax during the warmer afternoon hours.\n• Afternoon wildlife drive.\n• Enjoy a traditional outdoor bush dinner.\n• Overnight: Moremi Game Reserve.",
+      },
+      {
+        day: 'Day 4',
+        title: 'Moremi → Khwai Community Concession',
+        text: "• Breakfast and camp departure.\n• Drive towards Khwai through the northern Moremi area, subject to the condition of the route.\n• Cross into the Khwai Community Concession.\n• Check in at your campsite or lodge.\n• Enjoy an afternoon game drive.\n• Experience the beautiful Khwai River surroundings.\n• Overnight: Khwai.",
+      },
+      {
+        day: 'Day 5',
+        title: 'Full-day Khwai safari',
+        text: "• Early morning wildlife drive.\n• Look for lions, leopards, elephants and wild dogs.\n• Return to camp for breakfast.\n• Optional mokoro excursion with a local guide, subject to water levels.\n• Enjoy another game drive and sunset photography.\n• Overnight: Khwai.",
+      },
+      {
+        day: 'Day 6',
+        title: 'Khwai → Savuti',
+        text: "• Early breakfast and departure.\n• Travel towards Savuti through the designated 4x4 tracks.\n• Allow approximately 4–6 hours or longer, depending on sand and road conditions.\n• Arrive at campsite and check in.\n• Set up camp and relax.\n• Enjoy an evening around the campfire.\n• Overnight: Savuti, Chobe National Park.",
+      },
+      {
+        day: 'Day 7',
+        title: 'Discover Savuti',
+        text: "• Early morning game drive.\n• Explore the Savuti Marsh and surrounding wildlife areas where accessible.\n• Search for lions, elephants, hyenas and other predators.\n• Return to camp for lunch.\n• Afternoon self-drive safari.\n• Enjoy a spectacular African sunset.\n• Overnight: Savuti.",
+      },
+      {
+        day: 'Day 8',
+        title: 'Savuti → Chobe Riverfront',
+        text: "• Breakfast and check out.\n• Drive towards the Chobe Riverfront.\n• Enjoy wildlife viewing along the route.\n• Arrive at your campsite or lodge.\n• Afternoon game drive along the riverfront.\n• Photograph elephants, buffalo and hippos.\n• Enjoy sunset overlooking the Chobe River.\n• Overnight: Chobe Riverfront.",
+      },
+      {
+        day: 'Day 9',
+        title: 'Chobe National Park & Kasane',
+        text: "• Early morning game drive along the Chobe River.\n• Return for breakfast.\n• Depart for Kasane.\n• Check in at your lodge.\n• Optional afternoon Chobe River boat cruise with a licensed operator.\n• Enjoy dinner and relax after your safari adventure.\n• Overnight: Kasane.",
+      },
+      {
+        day: 'Day 10',
+        title: 'Departure from Kasane',
+        text: "• Breakfast at the lodge.\n• Check out.\n• Refuel and return the rental vehicle.\n• Transfer to Kasane International Airport, if required.\n• Depart Botswana. End of safari.",
+      },
+    ],
+  },
+  {
+    slug: '6-day-family-lodges-wildlife-safari',
+    name: '6 Day Family Lodges & Wildlife Safari',
+    shortName: '6 Day Family Safari',
+    category: 'Family 4x4 Lodge Safari',
+    duration: '6 Days / 5 Nights',
+    price: 'From $7,320',
+    priceNote: 'All package prices depend on season.',
+    heroImage: '/assets/images/big5/elephant.jpg',
+    gallery: [
+      '/assets/images/big5/elephant.jpg',
+      '/assets/images/services/bird-watching-lilac-roller.jpg',
+      'https://images.pexels.com/photos/16444281/pexels-photo-16444281.jpeg?auto=compress&cs=tinysrgb&h=1000&w=1800',
+      'https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?auto=format&fit=crop&w=1200&q=80',
+    ],
+    accommodation: 'Family lodges & mid-range lodge in Maun, Nata & Kasane',
+    meals: 'Daily lodge breakfasts, picnic lunch in Moremi, and dinners included as outlined.',
+    highlights: [
+      'Private 4x4 safari vehicle with dedicated driver-guide',
+      'Full-day guided Moremi Game Reserve wildlife safari',
+      'Nata Bird Sanctuary visit & Makgadikgadi landscape sunset',
+      'Elephant Sands wildlife viewing stop en route to Kasane',
+      'Chobe National Park morning game drive & afternoon boat cruise',
+    ],
+    note: 'Starting point: Maun. Ends with private road transfer to Kasane International Airport.',
+    overview:
+      'A six-day private 4x4 family safari from Maun to Kasane — pairing comfortable family lodges with Moremi Game Reserve game drives, Nata Bird Sanctuary, Makgadikgadi sunsets, Elephant Sands, and Chobe River boat cruises.',
+    itinerary: [
+      {
+        day: 'Day 1',
+        title: 'Arrival in Maun',
+        text: "• Airport pickup by your private driver-guide.\n• Transfer to your family lodge.\n• Check in and enjoy lunch.\n• Afternoon relaxation and swimming.\n• Dinner and overnight in Maun.",
+      },
+      {
+        day: 'Day 2',
+        title: 'Moremi Game Reserve',
+        text: "• Breakfast at the lodge.\n• Travel by 4x4 safari vehicle to Moremi Game Reserve.\n• Guided wildlife viewing throughout the day.\n• Picnic lunch.\n• Look out for elephants, lions, giraffes and zebras.\n• Return to Maun in the afternoon.\n• Dinner and overnight.",
+      },
+      {
+        day: 'Day 3',
+        title: 'Maun → Nata',
+        text: "• Breakfast and check out.\n• Private road transfer from Maun to Nata.\n• Stop at Gweta for refreshments.\n• Arrive at your mid-range lodge.\n• Visit Nata Bird Sanctuary, subject to conditions.\n• Enjoy the Makgadikgadi landscape and sunset.\n• Dinner and overnight in Nata.",
+      },
+      {
+        day: 'Day 4',
+        title: 'Nata → Kasane',
+        text: "• Breakfast at the lodge.\n• Depart for Kasane in your private vehicle.\n• Stop at Elephant Sands for refreshments and wildlife viewing, if arranged.\n• Continue to Kasane.\n• Check in at your family lodge.\n• Afternoon relaxation.\n• Dinner and overnight.",
+      },
+      {
+        day: 'Day 5',
+        title: 'Chobe National Park',
+        text: "• Breakfast at the lodge.\n• Guided morning game drive in Chobe National Park.\n• Return for lunch.\n• Afternoon Chobe River boat cruise.\n• Wildlife photography and family activities.\n• Dinner and overnight in Kasane.",
+      },
+      {
+        day: 'Day 6',
+        title: 'Departure',
+        text: "• Breakfast.\n• Check out.\n• Private road transfer to Kasane International Airport.\n• Departure.",
+      },
+    ],
+  },
+  {
+    slug: '10-day-machaba-gomoti-victoria-falls',
+    name: '10 Day Machaba, Gomoti Plains & Victoria Falls Safari',
+    shortName: '10 Day Vic Falls Safari',
+    category: '4x4 Safari & Adventure',
+    duration: '10 Days / 9 Nights',
+    price: 'From $13,150',
+    priceNote: 'All package prices depend on season.',
+    heroImage: '/assets/images/big5/leopard.jpg',
+    gallery: [
+      '/assets/images/big5/leopard.jpg',
+      '/assets/images/packages/delta-chalet.jpg',
+      '/assets/images/safari-camp-history.jpg',
+      'https://images.pexels.com/photos/35994684/pexels-photo-35994684.jpeg?auto=compress&cs=tinysrgb&h=900&w=1920',
+    ],
+    accommodation: 'Safari lodges & camps across Machaba, Gomoti Plains & Kasane',
+    meals: 'Breakfasts, camp dinners & Lookout Café lunch included as outlined.',
+    highlights: [
+      'Game drives, walking safaris, mokoro rides, bird watching & bonfires at Machaba',
+      'Day and night game drives, mokoro rides & boat rides at Gomoti Plains',
+      'Morning and night game drives in Kasane plus Zambezi River safari',
+      'Lunch at the Lookout Café and guided tour of Victoria Falls',
+      'Thrilling zipline experience over Victoria Falls',
+    ],
+    note: 'Transportation by 4x4 safari vehicle from Maun through Machaba and Gomoti Plains to Kasane and Victoria Falls.',
+    overview:
+      'A ten-day 4x4 wildlife and adventure expedition from Maun through Machaba and Gomoti Plains to Kasane and Victoria Falls — featuring walking safaris, mokoro and boat rides, day and night game drives, Zambezi River safaris, and Victoria Falls ziplining.',
+    itinerary: [
+      {
+        day: 'Day 1–4',
+        title: 'Arrival in Maun → Machaba',
+        text: "• Game drive.\n• Walking safari.\n• Mokoro rides.\n• Bird watching.\n• Bonfires.\n• Dinners.",
+      },
+      {
+        day: 'Day 4–7',
+        title: 'Gomoti Plains',
+        text: "• Night and day game drives.\n• Mokoro rides.\n• Boat rides.\n• Breakfast.\n• Dinner.",
+      },
+      {
+        day: 'Day 7–9',
+        title: 'Kasane & Victoria Falls',
+        text: "• Arrive in Kasane.\n• Lunch at the Lookout Café.\n• Morning and night game drives.\n• Zambezi River safari.\n• Guided tour of Victoria Falls.\n• Zipline in Victoria Falls.",
+      },
+      {
+        day: 'Day 10',
+        title: 'Kasane (departure)',
+        text: "• Departure from Kasane.\n• End of tour.",
+      },
+    ],
+  },
 ];
 
 export function getPackage(slug: string): Package | undefined {
@@ -378,6 +692,11 @@ export const planTripDestinations = [
   { id: 'okavango-safari', label: 'Okavango Delta Safari', image: '/assets/images/packages/delta-chalet.jpg' },
   { id: 'luxury-belmond', label: 'Luxury Belmond, Delta & Victoria Falls', image: 'https://images.unsplash.com/photo-1540979388789-6cee28a1cdc9?auto=format&fit=crop&w=1200&q=80' },
   { id: '7-day-delta-chobe', label: '7 Day Delta & Chobe', image: 'https://images.pexels.com/photos/35994684/pexels-photo-35994684.jpeg?auto=compress&cs=tinysrgb&h=900&w=1920' },
+  { id: '8-day-romantic-safari', label: '8 Day Okavango, Moremi & Chobe Romantic Safari', image: 'https://images.pexels.com/photos/35722304/pexels-photo-35722304.jpeg?auto=compress&cs=tinysrgb&h=1000&w=1800' },
+  { id: '5-day-moremi-khwai', label: '5 Day Moremi & Khwai Private 4x4 Safari', image: '/assets/images/safari-camp-history.jpg' },
+  { id: '10-day-4x4-self-drive', label: '10 Day Botswana 4x4 Self-Drive Adventure', image: '/assets/images/plan-your-trip.jpg' },
+  { id: '6-day-family-safari', label: '6 Day Family Lodges & Wildlife Safari', image: '/assets/images/big5/elephant.jpg' },
+  { id: '10-day-machaba-gomoti', label: '10 Day Machaba, Gomoti Plains & Victoria Falls Safari', image: '/assets/images/big5/leopard.jpg' },
 ];
 
 export const planTripGroupSizes = [

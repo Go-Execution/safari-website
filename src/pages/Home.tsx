@@ -22,7 +22,7 @@ const ctaImage = 'https://images.pexels.com/photos/35722304/pexels-photo-3572230
 const quickLinks = [
   { title: 'About Us', desc: 'Meet the team', path: '/about', image: 'https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=1200&q=80' },
   { title: 'What We Offer', desc: 'Tailor-made safaris', path: '/services', image: 'https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?auto=format&fit=crop&w=1200&q=80' },
-  { title: 'Our Packages', desc: 'Four journeys', path: '/packages', image: 'https://images.unsplash.com/photo-1534177616072-ef7dc120449d?auto=format&fit=crop&w=1200&q=80' },
+  { title: 'Our Packages', desc: 'Nine journeys', path: '/packages', image: 'https://images.unsplash.com/photo-1534177616072-ef7dc120449d?auto=format&fit=crop&w=1200&q=80' },
   { title: 'Plan Your Trip', desc: 'Build your itinerary', path: '/plan-your-trip', image: '/assets/images/plan-your-trip.jpg' },
 ];
 
@@ -236,7 +236,7 @@ export default function Home() {
               <ArrowUpRight size={15} className="text-amber group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
             </Link>
           </div>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
             {packages.map((pkg) => (
               <PackageCard key={pkg.slug} pkg={pkg} compact />
             ))}

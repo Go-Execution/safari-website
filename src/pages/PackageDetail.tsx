@@ -143,7 +143,7 @@ export default function PackageDetail() {
                   </button>
                   <div className={`overflow-hidden transition-all duration-400 ${isOpen ? 'max-h-[2000px]' : 'max-h-0'}`}>
                     <div className="pb-6 pl-14 pr-4">
-                      <p className="text-sm lg:text-base text-inkSoft leading-relaxed">{day.text}</p>
+                      <p className="text-sm lg:text-base text-inkSoft leading-relaxed whitespace-pre-line">{day.text}</p>
                       {(day.highlights || day.meals) && (
                         <div className="flex flex-wrap gap-3 mt-5">
                           {day.highlights && (
